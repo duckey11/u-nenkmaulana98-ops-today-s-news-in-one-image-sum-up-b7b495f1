@@ -413,7 +413,7 @@ def card(cv, x, y, w, h, accent, headline, body, source, scene):
     cv.draw_text(headline, ix, cy, 3, INK, bold=True)
     cy += 3 * 7 + 5
     scene(cv, ix, cy, iw, 40)
-    cy += 40 + 5
+    cy += 40 + 9
     # source block anchored at the bottom, wrapped to the card width
     src_lines = cv.wrap(source, 2, iw)
     src_y = y + h - 10 - len(src_lines) * 15
